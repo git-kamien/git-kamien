@@ -1,39 +1,11 @@
-## Hello, I'm `hrabia_kamien` from 🇵🇱
-A humble passionate of Closed-Source Programming in `Zig, RS, TS, JS, C` languages, Security enginner & Pixel-arter.
+## Hello 👋, I'm `hrabia_kamien` from Republic of Poland.
+A humble passionate Programmer and of World Wide Web Security, mostly of closed-source software using `Zig, Rust, Typescript, Javascript` languages.<br>
 
-## Commonly used technologies
-* **Typescript**:
-*   - Frontend
-*   -   - Tailwind CSS - `CSS framework`
-*   -   - PrimeVue - `Component library for Vue`
-*   -   - DaisyUi - `Component library for Tailwind CSS`
-*   -   - VueUse - `Vue composition utilities`
-*   -   - Pinia - `Store ecosystem for Vue`
-*   -   - VueJs - `Core framework`
-*   - Backend
-*   -   - PostgresSQL - `Database dialect`
-*   -   - Sequelize - `Database ORM`
-*   -   - Socket.io - `WebSocket communication`
-*   -   - Fastify - `HTTP(s) communication`
-*   -   - Docker - `Containerization`
-*   -   - NestJs - `Core framework`
-* **Rustlang**:
-*   - WebAssembly
-*   -   - Wasm-Bindgen - `High-level interactions between WASM components and JavaScript`
-*   -   - RustScript - `Hand-written framework for Wasm-Bindgen with rich support utilities`
-*   - Backend
-*   -   - PostgresSQL - `Database dialect`
-*   -   - Diesel - `Database ORM`
-*   -   - Axum - `Websocket communication`
-*   -   - Axum - `HTTP(s) communication`
-*   -   - Axum - `Core framework`
-* **Softwares**:
-*   - VeraCrypt - `Disk image(s) encryption`
-*   - VsCodium - `Community-driven distribution of VsCode editor`
-*   - DbGate - `Comfortable database client`
-* **Pixel arting**
-*  - Aseprite - `Editor for animating & spriting`
-*  - Gimp - `Editor for coloring`
+> **I do not accept offers of collaboration, unless I am the one who wish initiates them.**<br>
+> **I deeply value my peace of mind and privacy.**
+
+## Contact
+**Signal:** [hrabia_kamien.79](https://signal.me/#eu/Iic6Lu09zYrR0qVa1DpvrQWxGuhVgKa0u7MffecPsu8Nlb8DKzJI9o12GRrj_2qr)
 
 ## PGP Key (RSA-4096):
 ```
