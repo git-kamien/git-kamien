@@ -1,5 +1,5 @@
 ## Hello 👋, I'm `hrabia_kamien` from Republic of Poland.
-A humble passionate Programmer and of World Wide Web Security, mostly of closed-source software using `Zig, Rust, Typescript, Javascript` languages.<br>
+A humble passionate Programmer and of World Wide Web Security, mostly developing complexity closed-source software's using `Zig, Rust, Typescript, Javascript` languages.<br>
 
 > **I do not accept offers of collaboration, unless I am the one who wish initiates them.**<br>
 > **I deeply value my peace of mind and privacy.**
